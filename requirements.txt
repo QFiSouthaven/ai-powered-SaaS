@@ -1,0 +1,32 @@
+google-generativeai
+python-dotenv
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+redis
+kafka-python
+tensorflow
+scikit-learn
+numpy
+pandas
+pydantic
+websockets
+aioredis
+asyncpg
+httpx
+python-multipart
+python-jose[cryptography]
+bcrypt
+alembic
+# Monitoring and system health dependencies
+psutil
+requests
+aiofiles
+# Testing dependencies
+pytest
+pytest-asyncio
+pytest-cov
+# Additional logging and monitoring
+loguru
+prometheus-client

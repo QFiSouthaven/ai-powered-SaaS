@@ -1,0 +1,41 @@
+{
+  "test_summary": {
+    "total_tests": 6,
+    "passed_tests": 1,
+    "failed_tests": 5,
+    "success_rate": "16.7%",
+    "timestamp": "2025-08-26T02:07:09.093013"
+  },
+  "test_results": {
+    "frontend_structure": {
+      "status": "PASSED",
+      "message": "All required frontend files present",
+      "timestamp": "2025-08-26T02:07:08.775091"
+    },
+    "database_models": {
+      "status": "FAILED",
+      "message": "Error: No module named 'sqlalchemy'",
+      "timestamp": "2025-08-26T02:07:08.789865"
+    },
+    "ai_agents": {
+      "status": "FAILED",
+      "message": "Error: No module named 'numpy'",
+      "timestamp": "2025-08-26T02:07:08.797505"
+    },
+    "api_endpoints": {
+      "status": "FAILED",
+      "message": "Error: No module named 'sqlalchemy'",
+      "timestamp": "2025-08-26T02:07:09.087274"
+    },
+    "gamification_system": {
+      "status": "FAILED",
+      "message": "Error: No module named 'numpy'",
+      "timestamp": "2025-08-26T02:07:09.090576"
+    },
+    "prediction_accuracy": {
+      "status": "FAILED",
+      "message": "Error: No module named 'numpy'",
+      "timestamp": "2025-08-26T02:07:09.092988"
+    }
+  }
+}
